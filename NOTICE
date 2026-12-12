@@ -1,0 +1,21 @@
+AssistFlow (`assistagentflow`)
+Third-Party Software Notices and Attribution
+
+1. Hermes Agent (base agent runtime, tools, CLI, gateway, and skill ecosystem)
+   - Upstream: https://github.com/NousResearch/hermes-agent
+   - Copyright: Copyright (c) 2025 Nous Research
+   - License: MIT (see `LICENSE`)
+   - Note: Refactored into `src/`, pruned of standalone web/desktop/TUI frontends
+     and legacy `acp_adapter/`, with bundled/optional skills unified under `skills/`.
+
+2. AssistLexFlow (`local-lm-runtime`, optional local LLM bridge in `src/assistflow/llm.py`)
+   - Repository: https://github.com/TahsinCr/assistlexflow
+   - License: GPL-3.0-only
+   - Loaded as an optional external Python SDK / shared library for managed
+     `llama-server` orchestration, hardware auto-scaling, and KV-cache relay.
+
+3. AssistVoxFlow (`local-voice-runtime`, optional voice bridge in `src/assistflow/voice.py`)
+   - Repository: https://github.com/TahsinCr/assistvoxflow
+   - License: GPL-3.0-only
+   - Loaded as an optional external Python SDK / shared library for local STT,
+     TTS, VAD, and audio hardware inspection.
