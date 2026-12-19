@@ -1,0 +1,16 @@
+AssistFlow (`assistflow`)
+Third-Party Software Notices and Attribution
+
+Companion ecosystem runtimes:
+
+1. AssistLexFlow (`local-lm-runtime`)
+   - Repository: https://github.com/TahsinCr/assistlexflow
+   - License: GPL-3.0-only
+
+2. AssistVoxFlow (`local-voice-runtime`)
+   - Repository: https://github.com/TahsinCr/assistvoxflow
+   - License: GPL-3.0-only
+
+Historical note:
+The previous Hermes/Python implementation is archived on the
+`legacy/hermes-python` branch (tag `v0.1.0`) under its original MIT license.
